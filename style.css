@@ -1,0 +1,32 @@
+:root { --paper: #f4f1ec; --ink: #24271f; --line: #24271f26; }
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { background: var(--paper); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+canvas { display: block; image-rendering: auto; }
+[hidden] { display: none !important; }
+#scene-track { position: fixed; left: 0; top: 0; width: 200%; height: 100%; will-change: transform; }
+#artwork { position: absolute; left: 0; top: 0; width: 50%; height: 100%; }
+#other-side { position: absolute; left: 50%; top: 0; width: 50%; height: 100%; overflow: hidden; isolation: isolate; background: #f4f1ec; }
+#other-gradient { position: absolute; inset: 0; z-index: 0; opacity: 0; pointer-events: none; }
+#other-fire { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; image-rendering: pixelated; pointer-events: none; }
+.other-item { position: absolute; z-index: 2; object-fit: contain; user-select: none; pointer-events: none; }
+#other-message { position: absolute; inset: 0; z-index: 3; margin: 0; pointer-events: none; }
+#other-message img { position: absolute; display: block; opacity: 0; }
+#train { position: absolute; left: 0; z-index: 2; display: block; padding: 0; min-height: 0; border: 0; border-radius: 0; background: transparent; pointer-events: none; user-select: none; will-change: transform; }
+#train-image { display: block; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+#train:enabled { pointer-events: auto; cursor: pointer; }
+#train:disabled { opacity: 1; cursor: default; }
+#train:focus-visible { outline: 3px solid #0a0e58; outline-offset: -4px; }
+#controls { position: fixed; right: 24px; bottom: 24px; z-index: 4; }
+#menu-toggle { width: 40px; height: 40px; padding: 0; font-size: 27px; line-height: 1; border-radius: 4px; }
+#controls-panel { position: absolute; right: 0; bottom: 48px; width: 164px; padding: 6px; background: var(--paper); border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 5px 20px #02020226; }
+#controls-panel button { display: block; width: 100%; text-align: left; font-size: 12px; border-color: transparent; }
+#status:not([hidden]) { position: fixed; left: 24px; bottom: 24px; max-width: calc(100vw - 230px); margin: 0; padding: 10px; background: var(--paper); font-size: 12px; }
+button { min-height: 36px; padding: 0 15px; font-family: inherit; font-size: 11px; background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: 2px; cursor: pointer; }
+button:hover { background: #24271f0b; border-color: var(--ink); }
+button:disabled { opacity: .4; cursor: wait; }
+#pause { background: var(--ink); color: var(--paper); }
+:focus-visible { outline: 2px solid #003aaa; outline-offset: 4px; }
+@media (max-width: 700px) {
+  #controls { right: 16px; bottom: 16px; }
+}
