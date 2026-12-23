@@ -1,0 +1,149 @@
+:root {
+  color-scheme: dark;
+  --orange: #fd4e17;
+  --blue: #004aad;
+  --footer-blue: #0d39a4;
+  --font: "neue-haas-grotesk-display", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { background: #020202; }
+body { margin: 0; color: #fff; font-family: var(--font); font-weight: 500; font-synthesis: none; }
+h1, h2, p, blockquote, figure, ul { margin: 0; padding: 0; }
+h1, h2 { font-weight: inherit; }
+a { color: inherit; text-decoration: none; }
+img { display: block; }
+
+.panel {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 1024.5 / 576;
+  overflow: hidden;
+  container-type: inline-size;
+}
+.panel::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  left: -0.884322%;
+  top: -2.128801%;
+  width: 102.432691%;
+  height: 177.507888%;
+  background: url("assets/section-background.png") 0 0 / 100% 100% no-repeat;
+}
+.placed {
+  position: absolute;
+  left: calc(var(--x) * 100% / 1024.5);
+  top: calc(var(--y) * 100% / 576);
+  width: calc(var(--w) * 100% / 1024.5);
+  font-size: calc(var(--f) * 100cqw / 1024.5);
+  line-height: var(--line, 1);
+}
+.line { display: block; white-space: nowrap; }
+.justify .line { text-align: justify; text-align-last: justify; }
+.justify .line:last-child { text-align-last: left; }
+.orange { color: var(--orange); }
+.panel-footer {
+  position: absolute;
+  top: 94.921875%;
+  left: 1.836993%;
+  right: 2.438263%;
+  display: flex;
+  justify-content: space-between;
+  font-size: calc(10 * 100cqw / 1024.5);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.hero-map { position: absolute; z-index: -1; left: -15.333391%; top: -9.191321%; width: 131.771579%; height: 124.869787%; }
+.hero-title { --x: 241.13; --y: 250.39; --w: 542.24; --f: 88; color: var(--orange); text-align: center; }
+.hero-description { --x: 241.13; --y: 330.65; --w: 542.24; --f: 16.99; --line: 1.147734; text-align: left; }
+
+.climate-title { --x: 79; --y: 201.74; --w: 450; --f: 79.99; color: var(--orange); }
+.climate-subtitle { --x: 83.33; --y: 310.85; --w: 455; --f: 70; white-space: nowrap; }
+.climate-goal { --x: 602.38; --y: 98.18; --w: 364.1; --f: 16.98; --line: 0.971731; }
+.climate-strategies { --x: 602.38; --y: 254.26; --w: 364.1; --f: 16; --line: 0.984375; }
+.climate-finance { --x: 602.38; --y: 406.71; --w: 364.1; --f: 16; --line: 0.984375; }
+
+.portrait { position: absolute; left: 5.622255%; top: 21.194449%; width: 31.405564%; }
+.portrait-frame { position: relative; aspect-ratio: 1; overflow: hidden; }
+.portrait-frame img { position: absolute; left: -48.211187%; top: 0; width: 191.142183%; height: auto; max-width: none; }
+.portrait figcaption { margin-top: calc(12 * 100cqw / 1024.5); font-size: calc(10.45 * 100cqw / 1024.5); line-height: 1; color: var(--orange); }
+.quotation { --x: 417.58; --y: 125.56; --w: 548.9; --f: 21; --line: 1; color: var(--orange); text-align: center; }
+.quotation-credit { --x: 417.58; --y: 180.41; --w: 300; --f: 10; color: var(--orange); }
+.perspective-copy { --x: 553.98; --y: 241.24; --w: 412.5; --f: 16; --line: 0.984375; }
+.perspective-copy p + p { margin-top: calc(15.75 * 100cqw / 1024.5); }
+
+.reality-title { --x: 65.25; --y: 69.52; --w: 500; --f: 70.43; color: var(--orange); }
+.stat-motorbikes-label { --x: 57.6; --y: 205.45; --w: 330; --f: 13.99; }
+.stat-motorbikes-number { --x: 57.6; --y: 241.44; --w: 240; --f: 67.43; color: var(--orange); white-space: nowrap; }
+.stat-motorbikes-description { --x: 57.6; --y: 314.75; --w: 305.08; --f: 13.99; --line: 0.964975; }
+.stat-energy-label { --x: 641.89; --y: 205.45; --w: 325; --f: 13.99; text-align: right; white-space: nowrap; }
+.stat-energy-number { --x: 754.85; --y: 241.44; --w: 198.6; --f: 67.43; color: var(--orange); text-align: right; }
+.stat-energy-description { --x: 641.89; --y: 314.75; --w: 325; --f: 13.99; --line: 0.964975; text-align: right; }
+.stat-food-number { --x: 413.17; --y: 383.7; --w: 197.68; --f: 67.43; color: var(--orange); text-align: center; }
+.stat-food-description { --x: 413.17; --y: 455.22; --w: 197.68; --f: 13.99; --line: 0.964975; }
+.source-link { --w: 41.318567; --f: 10; height: 3.545137%; display: flex; align-items: center; justify-content: center; color: #020202; background: var(--orange); border-radius: 999px; }
+.source-motorbikes { --x: 58.485133; --y: 352.205015; }
+.source-energy { --x: 925.570157; --y: 353.723824; }
+.source-food { --x: 413.166223; --y: 492.934628; }
+.source-link::after { content: ""; position: absolute; inset: calc(-5 * 100cqw / 1024.5); }
+
+.artwork-title { --x: 57.6; --y: 185.04; --w: 540; --f: 88; color: var(--orange); }
+.artwork-description { --x: 57.6; --y: 290.16; --w: 542.24; --f: 16.99; --line: 1.147734; }
+.artwork-link { --x: 57.6; --y: 372.625024; --w: 131.520667; --f: 16.99; height: 7.128491%; display: flex; align-items: center; justify-content: center; color: var(--orange); background: var(--blue); border-radius: 999px; white-space: nowrap; }
+.source-link:hover, .artwork-link:hover { filter: brightness(1.1); }
+a:focus-visible { outline: 2px solid #fff; outline-offset: 5px; }
+
+.credits-title { --x: 66.68; --y: 138.46; --w: 891.14; --f: 66.79; text-align: center; color: var(--orange); white-space: nowrap; }
+.team { list-style: none; }
+.team-member { --y: 270.65; --w: 180; --f: 16.99; --line: 1.147734; color: var(--orange); }
+.team-member span { display: block; white-space: nowrap; }
+.member-dung { --x: 66.68; }
+.member-linh { --x: 309.88; }
+.member-anh { --x: 581.01; }
+.member-phuong { --x: 796.37; }
+.credits-footer { position: absolute; top: 80.791672%; left: 0; width: 100%; bottom: 0; padding: calc(16.48 * 100cqw / 1024.5) calc(66.68 * 100cqw / 1024.5); color: var(--footer-blue); background: var(--orange); font-size: calc(12 * 100cqw / 1024.5); line-height: 1; }
+.credits-footer p { white-space: nowrap; }
+.credits-footer p + p { margin-top: calc(19.22 * 100cqw / 1024.5); }
+
+@media (max-width: 760px) {
+  .panel { aspect-ratio: auto; min-height: 100svh; padding: 64px 24px 76px; display: flex; flex-direction: column; justify-content: center; gap: 24px; }
+  .panel::before { top: 0; left: 0; width: 100%; height: 100%; background-size: cover; background-position: center top; }
+  .placed, .portrait { position: static; width: auto; font-size: 17px; line-height: 1.35; }
+  .line { display: inline; white-space: normal; }
+  .line + .line::before { content: " "; }
+  .justify .line, .justify .line:last-child { text-align: inherit; text-align-last: auto; }
+  .panel-footer { top: auto; bottom: 22px; left: 24px; right: 24px; align-items: end; gap: 20px; font-size: 10px; line-height: 1.35; white-space: normal; }
+  .panel-footer span:first-child { max-width: 230px; }
+  .hero-map { left: -70%; top: 0; width: 240%; height: 100%; object-fit: cover; }
+  .hero-title, .artwork-title { font-size: clamp(64px, 18vw, 110px); line-height: 1; }
+  .hero-description { text-align: center; font-size: 16px; }
+  .climate-title { font-size: 64px; line-height: 1; }
+  .climate-subtitle { font-size: clamp(36px, 9vw, 64px); line-height: 1; white-space: normal; margin-bottom: 16px; }
+  .portrait { width: min(100%, 360px); }
+  .portrait figcaption { margin-top: 10px; font-size: 12px; }
+  .quotation { font-size: 23px; text-align: left; }
+  .quotation-credit { margin-top: -12px; font-size: 12px; }
+  .perspective-copy p + p { margin-top: 20px; }
+  .reality { gap: 42px; }
+  .reality-title { font-size: clamp(44px, 11vw, 70px); line-height: 1; }
+  .stat { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+  .stat-motorbikes-number, .stat-energy-number, .stat-food-number { font-size: 72px; line-height: 1; }
+  .stat-energy-label, .stat-energy-description, .stat-energy-number, .stat-food-number { text-align: left; white-space: normal; }
+  .source-link { width: 54px; height: 30px; min-height: 30px; font-size: 17px; }
+  .source-link::after { inset: -7px; }
+  .artwork-link { width: max-content; height: auto; min-height: 48px; padding: 10px 18px; font-size: 18px; }
+  .credits { justify-content: flex-start; padding-top: 76px; padding-bottom: 0; }
+  .credits-title { font-size: clamp(36px, 10vw, 62px); line-height: 1.1; white-space: normal; text-align: left; }
+  .team { display: grid; grid-template-columns: 1fr; gap: 24px; padding: 20px 0 36px; }
+  .team-member { font-size: 18px; }
+  .credits-footer { position: static; margin: auto -24px 0; width: calc(100% + 48px); padding: 24px; font-size: 12px; line-height: 1.5; }
+  .credits-footer p { white-space: normal; }
+  .credits-footer p + p { margin-top: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
